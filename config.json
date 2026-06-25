@@ -1,0 +1,64 @@
+{
+    "acoes": [
+        {
+            "nome": "iniciar",
+            "alvos": [
+                "pomodoro",
+                "ciclo",
+                "cronômetro",
+                "foco"
+            ]
+        },
+        {
+            "nome": "parar",
+            "alvos": [
+                "pomodoro",
+                "cronômetro",
+                "som",
+                "música",
+                "chuva"
+            ]
+        },
+        {
+            "nome": "tocar",
+            "alvos": [
+                "som",
+                "música",
+                "chuva",
+                "lo-fi"
+            ]
+        },
+        {
+            "nome": "lembrar",
+            "alvos": [
+                "tarefa",
+                "lembrete",
+                "pesquisa"
+            ]
+        },
+        {
+            "nome": "anotar",
+            "alvos": [
+                "tarefa",
+                "lembrete",
+                "ideia"
+            ]
+        },
+        {
+            "nome": "definir",
+            "alvos": [
+                "termo",
+                "palavra",
+                "conceito"
+            ]
+        },
+        {
+            "nome": "pesquisar",
+            "alvos": [
+                "termo",
+                "palavra",
+                "conceito"
+            ]
+        }
+    ]
+}
